@@ -7,10 +7,8 @@
 (website-url "https://github.com/jgrey4296/ccalc-mode")
 (keywords )
 
-(package-file "soar-mode.el")
-(files "soar-*.el")
-
-(script "test" "echo \"Error: no test specified\" && exit 1")
+(package-descriptor "soar-mode-pkg.el")
+(files "ccalc-mode.el" "ob-ccalc.el")
 
 (source "gnu")
 (source "melpa")
